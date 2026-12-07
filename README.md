@@ -24,6 +24,7 @@
 | [0238-product-of-array-except-self](https://github.com/sreecharan0009/GREENCODE/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sreecharan0009/GREENCODE/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/sreecharan0009/GREENCODE/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/sreecharan0009/GREENCODE/tree/master/0287-find-the-duplicate-number) |
 | [0334-increasing-triplet-subsequence](https://github.com/sreecharan0009/GREENCODE/tree/master/0334-increasing-triplet-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/sreecharan0009/GREENCODE/tree/master/0410-split-array-largest-sum) |
 | [0414-third-maximum-number](https://github.com/sreecharan0009/GREENCODE/tree/master/0414-third-maximum-number) |
@@ -73,6 +74,7 @@
 | [0069-sqrtx](https://github.com/sreecharan0009/GREENCODE/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/sreecharan0009/GREENCODE/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sreecharan0009/GREENCODE/tree/master/0240-search-a-2d-matrix-ii) |
+| [0287-find-the-duplicate-number](https://github.com/sreecharan0009/GREENCODE/tree/master/0287-find-the-duplicate-number) |
 | [0410-split-array-largest-sum](https://github.com/sreecharan0009/GREENCODE/tree/master/0410-split-array-largest-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/sreecharan0009/GREENCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sreecharan0009/GREENCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -234,6 +236,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/sreecharan0009/GREENCODE/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/sreecharan0009/GREENCODE/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/sreecharan0009/GREENCODE/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/sreecharan0009/GREENCODE/tree/master/0287-find-the-duplicate-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sreecharan0009/GREENCODE/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/sreecharan0009/GREENCODE/tree/master/0392-is-subsequence) |
 | [0647-palindromic-substrings](https://github.com/sreecharan0009/GREENCODE/tree/master/0647-palindromic-substrings) |
@@ -336,6 +339,7 @@
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/sreecharan0009/GREENCODE/tree/master/0090-subsets-ii) |
+| [0287-find-the-duplicate-number](https://github.com/sreecharan0009/GREENCODE/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/sreecharan0009/GREENCODE/tree/master/0645-set-mismatch) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/sreecharan0009/GREENCODE/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Game Theory
@@ -401,4 +405,12 @@
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sreecharan0009/GREENCODE/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/sreecharan0009/GREENCODE/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/sreecharan0009/GREENCODE/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
