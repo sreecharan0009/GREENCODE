@@ -39,6 +39,7 @@
 | [0645-set-mismatch](https://github.com/sreecharan0009/GREENCODE/tree/master/0645-set-mismatch) |
 | [0724-find-pivot-index](https://github.com/sreecharan0009/GREENCODE/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/sreecharan0009/GREENCODE/tree/master/0735-asteroid-collision) |
+| [0860-lemonade-change](https://github.com/sreecharan0009/GREENCODE/tree/master/0860-lemonade-change) |
 | [0877-stone-game](https://github.com/sreecharan0009/GREENCODE/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/sreecharan0009/GREENCODE/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/sreecharan0009/GREENCODE/tree/master/0907-sum-of-subarray-minimums) |
@@ -106,6 +107,7 @@
 | [0410-split-array-largest-sum](https://github.com/sreecharan0009/GREENCODE/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/sreecharan0009/GREENCODE/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/sreecharan0009/GREENCODE/tree/master/0605-can-place-flowers) |
+| [0860-lemonade-change](https://github.com/sreecharan0009/GREENCODE/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sreecharan0009/GREENCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sreecharan0009/GREENCODE/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Prefix Sum
