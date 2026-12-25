@@ -282,6 +282,7 @@
 | [0050-powx-n](https://github.com/sreecharan0009/GREENCODE/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/sreecharan0009/GREENCODE/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/sreecharan0009/GREENCODE/tree/master/0204-count-primes) |
+| [0319-bulb-switcher](https://github.com/sreecharan0009/GREENCODE/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/sreecharan0009/GREENCODE/tree/master/0412-fizz-buzz) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sreecharan0009/GREENCODE/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/sreecharan0009/GREENCODE/tree/master/0877-stone-game) |
@@ -449,4 +450,8 @@
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/sreecharan0009/GREENCODE/tree/master/0455-assign-cookies) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sreecharan0009/GREENCODE/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
