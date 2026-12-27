@@ -164,6 +164,7 @@
 | [2000-reverse-prefix-of-word](https://github.com/sreecharan0009/GREENCODE/tree/master/2000-reverse-prefix-of-word) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/sreecharan0009/GREENCODE/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sreecharan0009/GREENCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/sreecharan0009/GREENCODE/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -297,6 +298,7 @@
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/sreecharan0009/GREENCODE/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3870-count-commas-in-range](https://github.com/sreecharan0009/GREENCODE/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/sreecharan0009/GREENCODE/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/sreecharan0009/GREENCODE/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -357,6 +359,7 @@
 | [1260-shift-2d-grid](https://github.com/sreecharan0009/GREENCODE/tree/master/1260-shift-2d-grid) |
 | [1929-concatenation-of-array](https://github.com/sreecharan0009/GREENCODE/tree/master/1929-concatenation-of-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/sreecharan0009/GREENCODE/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3894-traffic-signal-color](https://github.com/sreecharan0009/GREENCODE/tree/master/3894-traffic-signal-color) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
