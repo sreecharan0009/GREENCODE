@@ -157,6 +157,7 @@
 | [0412-fizz-buzz](https://github.com/sreecharan0009/GREENCODE/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/sreecharan0009/GREENCODE/tree/master/0424-longest-repeating-character-replacement) |
 | [0647-palindromic-substrings](https://github.com/sreecharan0009/GREENCODE/tree/master/0647-palindromic-substrings) |
+| [0844-backspace-string-compare](https://github.com/sreecharan0009/GREENCODE/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/sreecharan0009/GREENCODE/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sreecharan0009/GREENCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/sreecharan0009/GREENCODE/tree/master/1021-remove-outermost-parentheses) |
@@ -186,6 +187,7 @@
 | [0496-next-greater-element-i](https://github.com/sreecharan0009/GREENCODE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sreecharan0009/GREENCODE/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/sreecharan0009/GREENCODE/tree/master/0735-asteroid-collision) |
+| [0844-backspace-string-compare](https://github.com/sreecharan0009/GREENCODE/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/sreecharan0009/GREENCODE/tree/master/0856-score-of-parentheses) |
 | [0907-sum-of-subarray-minimums](https://github.com/sreecharan0009/GREENCODE/tree/master/0907-sum-of-subarray-minimums) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sreecharan0009/GREENCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -282,6 +284,7 @@
 | [0392-is-subsequence](https://github.com/sreecharan0009/GREENCODE/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/sreecharan0009/GREENCODE/tree/master/0455-assign-cookies) |
 | [0647-palindromic-substrings](https://github.com/sreecharan0009/GREENCODE/tree/master/0647-palindromic-substrings) |
+| [0844-backspace-string-compare](https://github.com/sreecharan0009/GREENCODE/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/sreecharan0009/GREENCODE/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sreecharan0009/GREENCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/sreecharan0009/GREENCODE/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -368,6 +371,7 @@
 | ------- |
 | [0412-fizz-buzz](https://github.com/sreecharan0009/GREENCODE/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/sreecharan0009/GREENCODE/tree/master/0735-asteroid-collision) |
+| [0844-backspace-string-compare](https://github.com/sreecharan0009/GREENCODE/tree/master/0844-backspace-string-compare) |
 | [1260-shift-2d-grid](https://github.com/sreecharan0009/GREENCODE/tree/master/1260-shift-2d-grid) |
 | [1929-concatenation-of-array](https://github.com/sreecharan0009/GREENCODE/tree/master/1929-concatenation-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/sreecharan0009/GREENCODE/tree/master/2073-time-needed-to-buy-tickets) |
