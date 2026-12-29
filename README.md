@@ -38,6 +38,7 @@
 | [0605-can-place-flowers](https://github.com/sreecharan0009/GREENCODE/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sreecharan0009/GREENCODE/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/sreecharan0009/GREENCODE/tree/master/0645-set-mismatch) |
+| [0682-baseball-game](https://github.com/sreecharan0009/GREENCODE/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/sreecharan0009/GREENCODE/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/sreecharan0009/GREENCODE/tree/master/0735-asteroid-collision) |
 | [0860-lemonade-change](https://github.com/sreecharan0009/GREENCODE/tree/master/0860-lemonade-change) |
@@ -186,6 +187,7 @@
 | [0402-remove-k-digits](https://github.com/sreecharan0009/GREENCODE/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/sreecharan0009/GREENCODE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sreecharan0009/GREENCODE/tree/master/0503-next-greater-element-ii) |
+| [0682-baseball-game](https://github.com/sreecharan0009/GREENCODE/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/sreecharan0009/GREENCODE/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/sreecharan0009/GREENCODE/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/sreecharan0009/GREENCODE/tree/master/0856-score-of-parentheses) |
@@ -370,6 +372,7 @@
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/sreecharan0009/GREENCODE/tree/master/0412-fizz-buzz) |
+| [0682-baseball-game](https://github.com/sreecharan0009/GREENCODE/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/sreecharan0009/GREENCODE/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/sreecharan0009/GREENCODE/tree/master/0844-backspace-string-compare) |
 | [1260-shift-2d-grid](https://github.com/sreecharan0009/GREENCODE/tree/master/1260-shift-2d-grid) |
