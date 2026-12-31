@@ -18,6 +18,7 @@
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sreecharan0009/GREENCODE/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0090-subsets-ii](https://github.com/sreecharan0009/GREENCODE/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/sreecharan0009/GREENCODE/tree/master/0128-longest-consecutive-sequence) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/sreecharan0009/GREENCODE/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sreecharan0009/GREENCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/sreecharan0009/GREENCODE/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/sreecharan0009/GREENCODE/tree/master/0204-count-primes) |
@@ -181,6 +182,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/sreecharan0009/GREENCODE/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/sreecharan0009/GREENCODE/tree/master/0042-trapping-rain-water) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/sreecharan0009/GREENCODE/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/sreecharan0009/GREENCODE/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/sreecharan0009/GREENCODE/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sreecharan0009/GREENCODE/tree/master/0232-implement-queue-using-stacks) |
@@ -303,6 +305,7 @@
 | [0009-palindrome-number](https://github.com/sreecharan0009/GREENCODE/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/sreecharan0009/GREENCODE/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/sreecharan0009/GREENCODE/tree/master/0069-sqrtx) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/sreecharan0009/GREENCODE/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0204-count-primes](https://github.com/sreecharan0009/GREENCODE/tree/master/0204-count-primes) |
 | [0319-bulb-switcher](https://github.com/sreecharan0009/GREENCODE/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/sreecharan0009/GREENCODE/tree/master/0412-fizz-buzz) |
